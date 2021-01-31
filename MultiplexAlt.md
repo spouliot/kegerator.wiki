@@ -6,16 +6,16 @@ If price is a concern then this is a quite cheap alternative way to connect mult
 
 ## Required
 
-1x [M5 Atom Lite](https://m5stack.com/products/atom-lite-esp32-development-kit)
-1x [PaHUB I2C Hub](https://m5stack.com/products/pahub-unit)
-1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
-1x Custom Cable GX16-4 to PH2-4P
-1x USB-C cable (for power)
+* 1x [M5 Atom Lite](https://m5stack.com/products/atom-lite-esp32-development-kit)
+* 1x [PaHUB I2C Hub](https://m5stack.com/products/pahub-unit)
+* 1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
+* 1x Custom Cable GX16-4 to PH2-4P
+* 1x USB-C cable (for power)
 
 ## Optional
 
-1-4x Additional [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor)
-1-4x [ENVII Sensor](ttps://m5stack.com/products/env-ii-unit) for temperature / humidity
+* 1-4x Additional [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor)
+* 1-4x [ENVII Sensor](ttps://m5stack.com/products/env-ii-unit) for temperature / humidity
 
 ## Steps
 

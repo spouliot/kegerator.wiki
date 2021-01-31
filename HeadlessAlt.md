@@ -6,10 +6,10 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to [Flite Head
 
 ## Required
 
-1x [M5 Atom Lite](https://m5stack.com/products/atom-lite-esp32-development-kit)
-1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
-1x Custom Cable GX16-4 to PH2-4P
-1x USB-C cable (for power)
+* 1x [M5 Atom Lite](https://m5stack.com/products/atom-lite-esp32-development-kit)
+* 1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
+* 1x Custom Cable GX16-4 to PH2-4P
+* 1x USB-C cable (for power)
 
 ## Steps
 
@@ -20,7 +20,7 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to [Flite Head
 
 ## Pros
 
-* It might be cheaper - much depends on your enclosure solution and cables cost.
+* It might be cheaper - how much depends on your enclosure solution and cables cost.
 * You do **not** need a 3D printer.
 
 ## Cons

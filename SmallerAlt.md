@@ -6,10 +6,10 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to the [Flite 
 
 ## Required
 
-1x [M5StickC](https://m5stack.com/products/stick-c)
-1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
-1x Custom Cable GX16-4 to PH2-4P
-1x USB-C cable (for power)
+* 1x [M5StickC](https://m5stack.com/products/stick-c)
+* 1x [Flite Sensor](https://www.flitesense.com/product-page/flite-sensor)
+* 1x Custom Cable GX16-4 to PH2-4P
+* 1x USB-C cable (for power)
 
 ## Steps
 
@@ -20,7 +20,7 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to the [Flite 
 
 ## Pros
 
-* It might be cheaper - much depends on your enclosure solution and cables cost.
+* It might be cheaper - how much depends on your enclosure solution and cables cost.
 * You do **not** need a 3D printer.
 
 ## Cons
@@ -33,3 +33,5 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to the [Flite 
 
 * The USB-C cable (for power) that comes with the M5StickC unit is very short (and likely not be long enough for most usages, beside development)
 * There is a [M5StickC Plus](https://m5stack.com/collections/m5-core/products/m5stickc-plus-esp32-pico-mini-iot-development-kit) with a larger screen. However it cost more and does not ship with a USB cable.
+
+![m5 diff](m5stick-compare.jpg "Screen size difference")
