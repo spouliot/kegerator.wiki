@@ -14,8 +14,8 @@ If price is a concern then this is a quite cheap alternative way to connect mult
 
 ## Optional
 
-* 1-4x Additional [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor)
-* 1-4x [ENVII Sensor](ttps://m5stack.com/products/env-ii-unit) for temperature / humidity
+* 1-5x Additional [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor)
+* 1-5x [ENVII Sensor](https://m5stack.com/products/env-ii-unit) for temperature / humidity
 
 ## Steps
 

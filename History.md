@@ -37,7 +37,7 @@ I started to think what would be an ideal solution for my setup... YMMV.
 * Display all the data on my existing, large screen iPad
 * Avoid additional holes to drill in my kegerator
 
-That means 5 [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor) and one [ENVII Sensor](ttps://m5stack.com/products/env-ii-unit) would cover my requirements.
+That means 5 [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor) and one [ENVII Sensor](https://m5stack.com/products/env-ii-unit) would cover my requirements.
 
 You can chain several I2C devices, using a single controller, with an I2C hub. The key is to have a _smart_ (multiplex) hub that will allow the same address (same one is being used by all flite sensor) to share the I2C bus without conflicts.
 
