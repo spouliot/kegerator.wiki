@@ -27,7 +27,7 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to the [Flite 
 
 * The M5StickC enclosure is **not** splash proof. Liquids, including beer, does not mix well with electronics.
 * The screen is quite smaller and the UI is used for display only, not for calibration.
-* The mobile (iOS/Android) apps work thru the cloud. Only the original controllers software support this feature.
+* The mobile (iOS/Android) apps works thru the cloud. Only the original controllers software support this feature.
 
 ## Notes
 

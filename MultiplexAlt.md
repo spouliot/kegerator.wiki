@@ -1,6 +1,7 @@
 # Multiplex Alternative
 
-If price is a concern then this is a quite cheap alternative way to connect multiple Flite Sensors to a single controller.
+If price is a concern then this is a quite cheap alternative to connect multiple Flite Sensors to a single controller.
+Or you might be like me and give your kegerator space priority to beer :-)
 
 ![Multiplex](multiplex.jpg "Early version using M5StickC")
 
@@ -16,6 +17,7 @@ If price is a concern then this is a quite cheap alternative way to connect mult
 
 * 1-5x Additional [Flite Sensor(s)](https://www.flitesense.com/product-page/flite-sensor)
 * 1-5x [ENVII Sensor](https://m5stack.com/products/env-ii-unit) for temperature / humidity
+* 1-5x Custom Cable GX16-4 to PH2-4P
 
 ## Steps
 
@@ -33,10 +35,10 @@ If price is a concern then this is a quite cheap alternative way to connect mult
 
 ## Cons
 
-* There is no display on the Atom. This is meant to be used with an external solution.
+* There is no display on the Atom. This is meant to be used with an external display solution.
   * You could use a M5StickC for a small screen. YMMV.
-* Neither the Atom enclosure and (even less) the PaHUB are **not** splash proof. Liquids, including beer, does not mix well with electronics.
-* The mobile (iOS/Android) apps work thru the cloud. Only the original controllers software support this feature.
+* The Atom enclosure and (even less) the PaHUB are **not** splash proof. Liquids, including beer, does not mix well with electronics.
+* The mobile (iOS/Android) apps works thru the cloud. Only the original controllers software support this feature.
 
 ## Notes
 

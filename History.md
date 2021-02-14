@@ -72,16 +72,16 @@ Since I started this project there has been a few things happening...
 That's a very nice addition and it would have solved part of my problem but
 
 * it would require having an USB charging hub inside the kegerator. I already have and need one outside to power the iPad and Plaato/CO2 unit.
-* I am a limited in available height but, with a 90&deg; angle USB connector, I think I could have worked.
+* I am limited in available height but with a 90&deg; angle USB connector I think it could fit/work (untested). Definitively worht considering before taking the DIY plunge.
 
 ## New M5 controllers
 
 ### M5Atom Lite
 
-There's a new, largely compatible, screen-less, version of the M5StickC controller I used. It's much smaller, cheaper and the lack of screen is not an issue (for me) since it's meant to reside inside my kegerator. I deciced to switch to this new model.
+There's a new, largely compatible, screen-less, version of the M5StickC controller I used. It's much smaller, cheaper (even adding the cost of an USB cable) and the lack of screen is not an issue (for me) since it's meant to reside inside my kegerator. I deciced to switch to this new model.
 
 ### M5StickC Plus
 
-There's also a new updated M5StickC Plus. It's a bit costlier and does not come with it's own (even if short) USB cable. In my mind it just makes the Atom Lite an even better solution for this project.
+There's also a new updated [M5StickC Plus](https://m5stack.com/collections/m5-core/products/m5stickc-plus-esp32-pico-mini-iot-development-kit). It has a larger screen but is a bit costlier and does not come with it's own (even if short) USB cable. In my mind it just makes the Atom Lite an even better solution for this project.
 
 ![m5 diff](m5stick-compare.jpg "Screen size difference")

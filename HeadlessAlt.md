@@ -1,6 +1,6 @@
 # Headless Alternative
 
-This is a [DIY](https://www.flitesense.com/flite-diy) alternative to [Flite Headless Controller](https://www.flitesense.com/product-page/flite-headless-controller).
+This is a [DIY](https://www.flitesense.com/flite-diy) alternative to the [Flite Headless Controller](https://www.flitesense.com/product-page/flite-headless-controller).
 
 ![Headless](headless.jpg "Flite headless and M5Atom Lite controllers")
 
@@ -26,7 +26,7 @@ This is a [DIY](https://www.flitesense.com/flite-diy) alternative to [Flite Head
 ## Cons
 
 * The Atom enclosure is **not** splash proof. Liquids, including beer, does not mix well with electronics.
-* The mobile (iOS/Android) apps work thru the cloud. Only the original controllers software support this feature.
+* The mobile (iOS/Android) apps works thru the cloud. Only the original controllers software support this feature.
 
 ## Notes
 
